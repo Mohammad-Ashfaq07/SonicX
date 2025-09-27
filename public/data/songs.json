@@ -1,0 +1,86 @@
+{
+    "songs":[
+        {
+            "id":"1",
+            "songname":"Mehbooba",
+            "artist":"Ananya Bhatt",
+            "url":"https://res.cloudinary.com/dmbwhepa0/video/upload/v1757959034/Mehbooba_xu55nj.mp3",
+            "songcover":"https://res.cloudinary.com/dmbwhepa0/image/upload/c_fill,h_300,w_300/v1757957880/8bc804568900408fc47df2ccf1d0175a_krogdj.jpg",
+            "language":"Hindi"
+        },
+        {
+            "id":"2",
+            "songname":"Hungry Cheetah",
+            "artist":"Thaman s",
+            "url":"https://res.cloudinary.com/dmbwhepa0/video/upload/v1758002430/iSongs.info_01_-_Hungry_Cheetah_OG_Glimpse_ecq6y2.mp3",
+            "songcover":"https://res.cloudinary.com/dmbwhepa0/image/upload/c_fill,h_300,w_300/v1758002278/They-Call-Him-OG-2025-Trance-of-Omi-250x250_clyv8x.jpg",
+            "language":"Telugu"
+        },
+        {
+            "id":"3",
+            "songname":"Hangover",
+            "artist":"Meet-Bros and Salman Khan",
+            "url":"https://res.cloudinary.com/dmbwhepa0/video/upload/v1757959020/Hangover_v7ngn5.mp3",
+            "songcover":"https://res.cloudinary.com/dmbwhepa0/image/upload/c_fill,h_300,w_300/v1757957481/Kick-Hindi-2014-500x500_ughiyu.jpg",
+            "language":"Hindi"
+        },
+        {
+            "id":"4",
+            "songname":"Minnalvala",
+            "artist":"Sid Sriram and Shreya Ghosal",
+            "url":"https://res.cloudinary.com/dmbwhepa0/video/upload/v1758003012/Minnalwala_x6hbcd.mp3",
+            "songcover":"https://res.cloudinary.com/dmbwhepa0/image/upload/c_fill,w_300,h_300/v1757957208/d2725eb89528e91e4ab2bba82762f9c6_ayt0xp.jpg",
+            "language":"Malayalam"
+        },
+        {
+            "id":"5",
+            "songname":"Humsafar",
+            "artist":"Sachet and Parampara Tadon",
+            "url":"https://res.cloudinary.com/dmbwhepa0/video/upload/v1758439710/humsafar_kbavdw.mp3",
+            "songcover":"https://res.cloudinary.com/dmbwhepa0/image/upload/c_fill,w_300,h_300/v1758439112/mxv65muflf3kmjguqwcc.jpg",
+            "language":"Telugu"
+        },
+        {
+            "id":"6",
+            "songname":"Chammak Challo",
+            "artist":"Akon,Vishal and Shekhar",
+            "url":"https://res.cloudinary.com/dmbwhepa0/video/upload/v1758003807/Chammak_Challo_Film_Version_-_Raag.Fm_pc3kbz.mp3",
+            "songcover":"https://res.cloudinary.com/dmbwhepa0/image/upload/c_fill,w_300,h_300/v1758003822/Ra-One-Hindi-2011-500x500_tbfaur.jpg",
+            "language":"Hindi"
+        },
+        {
+            "id":"7",
+            "songname":"Zara si",
+            "artist":"Pritam and KK",
+            "url":"https://res.cloudinary.com/dmbwhepa0/video/upload/v1758439796/Zara_si_qqtmug.mp3",
+            "songcover":"https://res.cloudinary.com/dmbwhepa0/image/upload/c_fill,h_300,w_300/v1758439798/xrottisobkcmtu8w079y.jpg",
+            "language":"Hindi"
+        },
+        
+        {
+            "id":"8",
+            "songname":"Saans",
+            "artist":"Mohit Chauhan and Shreya",
+            "url":"https://res.cloudinary.com/dmbwhepa0/video/upload/v1758441700/Saans_gtlm8f.mp3",
+            "songcover":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS40nZO3q69da0hgwYDUZMLHstkMOlmGNWNRw&s",
+            "language":"Hindi"
+        },
+        {
+            "id":"9",
+            "songname":"",
+            "artist":"",
+            "url":"",
+            "songcover":"",
+            "language":""
+        },
+        {
+            "id":"10    ",
+            "songname":"",
+            "artist":"",
+            "url":"",
+            "songcover":"",
+            "language":""
+        }
+        
+    ]
+}
