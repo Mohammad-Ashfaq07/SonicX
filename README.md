@@ -1,12 +1,33 @@
-# React + Vite
+# 🎵 SonicX - React Music Player
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple yet modern **React music player application** built with **React.js**, **Tailwind CSS**, and **Cloudinary** for media hosting.  
+The app features a splash screen, music cards with covers, audio controls, and a favorites/search/about section.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 🎬 **Splash screen** on first load (shows only once)  
+- 🎶 **Song cards** with cover image, title, artist, and language  
+- ▶️ **Audio playback** with play/pause and automatic pause for other songs  
+- 📡 **Dynamic songs fetch** from backend (`json-server` or API)  
+- ☁️ **Cloudinary integration** for hosting and delivering media files (images & audio)  
+- 🔄 **Caching with localStorage** to avoid multiple API calls  
+- 📱 Responsive design using **Tailwind CSS**  
+- ⚡ Routing with **React Router v6**  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React.js, Tailwind CSS  
+- **Routing:** React Router v6  
+- **State Handling:** React Hooks (`useState`, `useEffect`, `useRef`)  
+- **Backend (local):** `json-server` (for mocking API)  
+- **Media Hosting:** [Cloudinary](https://cloudinary.com/)  
+
+---
+
+
+
+
